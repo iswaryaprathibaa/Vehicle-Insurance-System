@@ -1,0 +1,10 @@
+package com.hexaware.Vehicle.Enum;
+
+public enum ProposalStatus {
+	PROPOSAL_SUBMITTED,
+	ADDITIONAL_DOCUMENT_REQUIRED,
+	PAYMENT_SUCCESS,
+	QUOTE_GENERATED,
+	APPROVED,
+	REJECTED;
+}

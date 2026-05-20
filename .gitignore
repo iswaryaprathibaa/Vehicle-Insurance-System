@@ -1,0 +1,22 @@
+# node modules
+frontend/node_modules
+
+# react build
+frontend/build
+
+# env
+.env
+
+# java
+*.class
+*.log
+target/
+
+# vscode
+.vscode/
+
+# idea
+.idea/
+
+# OS
+.DS_Store
